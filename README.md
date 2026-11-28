@@ -101,7 +101,7 @@ Alle MGD-Plugins für WordPress, Shopware, JTL und Shopify findest du im Katalog
 
 ## Lizenz
 
-Dieses Plugin steht unter der [GPL-2.0-or-later](https://www.gnu.org/licenses/gpl-2.0.html). Den vollständigen Text enthält die Datei [LICENSE](LICENSE).
+Dieses Plugin ist proprietär (alle Rechte vorbehalten). Die Bedingungen stehen in der Datei [LICENSE](LICENSE).
 
 ## Impressum
 
