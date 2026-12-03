@@ -5,10 +5,11 @@ defined('ABSPATH') || exit;
 function mgd_slider_tools_page(): void
 {
     $new = admin_url('post-new.php?post_type=mgd_slider');
-    echo '<div class="mgd-tools-slider"><p><a class="button button-primary" href="' . esc_url($new) . '">Neuen Slider anlegen</a></p>';
+    // nur Inhalt, Kopf macht der Seitenrahmen vom Kit
+    echo '<section class="mgd-tools-slider mgd-kit-section mgd-ui-card"><p><a class="mgd-ui-btn" href="' . esc_url($new) . '">Neuen Slider anlegen</a></p>';
     $rows = get_posts(['post_type' => 'mgd_slider', 'post_status' => ['publish', 'draft', 'pending', 'private'], 'numberposts' => 100]);
     if (!$rows) {
-        echo '<p>Du hast noch keinen Slider. Lege einen an und binde ihn mit dem Shortcode oder dem Block „MGD Slider“ ein (in Divi gibt es das Modul „MGD Slider“).</p></div>';
+        echo '<p>Du hast noch keinen Slider. Lege einen an und binde ihn mit dem Shortcode oder dem Block „MGD Slider“ ein (in Divi gibt es das Modul „MGD Slider“).</p></section>';
 
         return;
     }
@@ -19,7 +20,7 @@ function mgd_slider_tools_page(): void
         echo '<tr><td>' . esc_html($p->post_title ?: ('Slider ' . $p->ID)) . '</td><td><code>[mgd_slider id="' . (int) $p->ID . '"]</code></td><td>' . esc_html($art)
             . '</td><td><a href="' . esc_url(get_edit_post_link($p->ID)) . '">Bearbeiten</a></td></tr>';
     }
-    echo '</tbody></table><p class="description">Kostenlos bis zu ' . (int) \MGD\Slider\Limits::FREE_SLIDERS . ' Slider. Die Lizenz verwaltest du unter MGD Tools › Lizenz.</p></div>';
+    echo '</tbody></table><p class="description">Kostenlos bis zu ' . (int) \MGD\Slider\Limits::FREE_SLIDERS . ' Slider. Die Lizenz verwaltest du unter MGD Tools › Lizenz.</p></section>';
 }
 
 // Slider-Liste für den Block (Titel + Id)

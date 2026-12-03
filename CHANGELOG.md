@@ -1,7 +1,8 @@
 # Änderungen
 
-## Unveröffentlicht
+## [2.5.2] - 2026-12-03
 
+- Einheitlicher Seitenkopf unter MGD Tools, Lizenzkarte mit Free-Schlüssel, Farben nur Schwarz/Weiß/Rot (Baukasten 1.22.0).
 - Rahmenfarbe des Sliders ist jetzt neutrales Grau (passt zu Schwarz/Weiß/Rot).
 
 ## [2.5.1] - 2026-12-03

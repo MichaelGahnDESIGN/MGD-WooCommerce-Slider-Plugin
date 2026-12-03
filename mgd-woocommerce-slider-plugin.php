@@ -3,7 +3,7 @@
  * Plugin Name:       MGD Slider
  * Plugin URI:        https://theme.michael-gahn.de/plugins/mgd-woocommerce-slider-plugin
  * Description:       Slider für WordPress, WooCommerce und Divi, mit Slides von Hand oder automatisch aus Beiträgen, Seiten und Shop-Artikeln.
- * Version:           2.5.1
+ * Version:           2.5.2
  * Requires at least: 6.5
  * Requires PHP:      8.1
  * Author:            Michael Gahn DESIGN
@@ -16,7 +16,7 @@ defined('ABSPATH') || exit;
 
 use MGD\WooSlider\Kit\Platform\WordPress\{Setup, Tools};
 
-define('MGD_SLIDER_VERSION', '2.5.1');
+define('MGD_SLIDER_VERSION', '2.5.2');
 define('MGD_SLIDER_FILE', __FILE__);
 define('MGD_SLIDER_DIR', plugin_dir_path(__FILE__));
 define('MGD_SLIDER_URL', plugin_dir_url(__FILE__));
@@ -53,7 +53,7 @@ try {
     Setup::tools(__FILE__, 'mgd-slider-woocommerce', 'woocommerce', MGD_SLIDER_VERSION, 'MGD Slider', $mgdUpdater, [
         'slug' => 'mgd-woocommerce-slider-plugin',
         'repo' => 'MGD-WooCommerce-Slider-Plugin',
-        'settings' => ['page' => 'mgd-slider', 'title' => 'Slider', 'cap' => 'edit_posts', 'render' => 'mgd_slider_tools_page'],
+        'settings' => ['page' => 'mgd-slider', 'title' => 'Slider', 'cap' => 'edit_posts', 'frame' => true, 'intro' => 'Hier stellst du den Slider ein.', 'render' => 'mgd_slider_tools_page'],
         'license' => false,
     ]);
 } catch (\Throwable $e) {

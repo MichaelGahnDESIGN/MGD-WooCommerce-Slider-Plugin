@@ -9,6 +9,11 @@ Ein "Super-Slider" für WooCommerce von Michael Gahn DESIGN. Zwei Arten:
 
 In der kostenlosen Version kannst du bis zu 5 Slider anlegen. Mit einer Pro-Lizenz sind es unbegrenzt viele.
 
+## Neu ab Version 2.5.2
+
+- Jede MGD-Seite hat oben denselben Kopf mit Umschalter **Automatisch · Hell · Dunkel** und dem Knopf **Jetzt prüfen**.
+- Es gibt eine **Lizenzkarte**. Dort siehst du deinen kostenlosen Schlüssel (verdeckt, mit Klick auf **Anzeigen** sichtbar).
+
 ## Was schon geht und was nicht
 
 - ✅ Lädt in WordPress, legt den Beitragstyp "Slider" an, Backend-Seite mit Einstellungen und Slides, Shortcode und Block (siehe Abschnitt Tests im Hauptplan).
