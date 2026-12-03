@@ -13,14 +13,15 @@ function mgd_slider_tools_page(): void
 
         return;
     }
-    echo '<table class="widefat striped"><thead><tr><th>Name</th><th>Shortcode</th><th>Art</th><th></th></tr></thead><tbody>';
+    echo '<table class="mgd-ui-table"><thead><tr><th>Name</th><th>Shortcode</th><th>Art</th><th></th></tr></thead><tbody>';
     foreach ($rows as $p) {
         $cfg = mgd_slider_get($p->ID) ?? [];
         $art = ($cfg['mode'] ?? '') === 'prime' ? 'Prime (automatisch)' : 'Klassisch';
-        echo '<tr><td>' . esc_html($p->post_title ?: ('Slider ' . $p->ID)) . '</td><td><code>[mgd_slider id="' . (int) $p->ID . '"]</code></td><td>' . esc_html($art)
-            . '</td><td><a href="' . esc_url(get_edit_post_link($p->ID)) . '">Bearbeiten</a></td></tr>';
+        // data-label = Beschriftung am Handy
+        echo '<tr><td data-label="Name">' . esc_html($p->post_title ?: ('Slider ' . $p->ID)) . '</td><td data-label="Shortcode"><code>[mgd_slider id="' . (int) $p->ID . '"]</code></td><td data-label="Art">' . esc_html($art)
+            . '</td><td data-label="Aktion"><a href="' . esc_url(get_edit_post_link($p->ID)) . '">Bearbeiten</a></td></tr>';
     }
-    echo '</tbody></table><p class="description">Kostenlos bis zu ' . (int) \MGD\Slider\Limits::FREE_SLIDERS . ' Slider. Die Lizenz verwaltest du unter MGD Tools › Lizenz.</p></section>';
+    echo '</tbody></table><p>Kostenlos bis zu ' . (int) \MGD\Slider\Limits::FREE_SLIDERS . ' Slider. Die Lizenz verwaltest du unter MGD Tools › Lizenz.</p></section>';
 }
 
 // Slider-Liste für den Block (Titel + Id)
@@ -70,7 +71,7 @@ function mgd_slider_metabox(WP_Post $post): void
     echo '<tr><th>Aussehen</th><td>Seitenverhältnis ' . mgd_slider_field_select('aspect', array_combine($opt['aspect'], $opt['aspect']), $c['aspect'])
         . ' Zuschnitt ' . mgd_slider_field_select('fit', ['cover' => 'Füllen (zuschneiden)', 'contain' => 'Ganz zeigen'], $c['fit'])
         . ' Text ' . mgd_slider_field_select('align', ['left' => 'links', 'center' => 'mittig', 'right' => 'rechts'], $c['align'])
-        . '<br>Akzentfarbe <input type="text" name="mgd_cfg[accent]" data-mgd-color value="' . esc_attr($c['accent']) . '" placeholder="#c8161a" class="small-text"> <span class="description">(leer = Farbe des Themes; Colorpicker kommt aus der Theme-Komponente, folgt)</span></td></tr></table>';
+        . '<br>Akzentfarbe <input type="text" name="mgd_cfg[accent]" data-mgd-color value="' . esc_attr($c['accent']) . '" placeholder="#c8161a" class="small-text"> <span class="description">(leer = Farbe des Themes)</span></td></tr></table>';
 
     // Quelle der Inhalte: Shop-Artikel (nur mit WooCommerce) oder WordPress-Inhalte
     $ctn = mgd_slider_content_get($post->ID);
