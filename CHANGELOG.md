@@ -1,5 +1,9 @@
 # Änderungen
 
+## Unveröffentlicht
+
+- Rahmenfarbe des Sliders ist jetzt neutrales Grau (passt zu Schwarz/Weiß/Rot).
+
 ## [2.5.1] - 2026-12-03
 
 - Eigene Primärfarbe aus MGD Tools jetzt auch auf Knöpfen, Schildern und Links, im Dunkel-Modus automatisch gut lesbar.
