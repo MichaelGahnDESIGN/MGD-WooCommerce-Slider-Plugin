@@ -6,7 +6,7 @@ function mgd_slider_tools_page(): void
 {
     $new = admin_url('post-new.php?post_type=mgd_slider');
     // nur Inhalt, Kopf macht der Seitenrahmen vom Kit
-    echo '<section class="mgd-tools-slider mgd-kit-section mgd-ui-card"><p><a class="mgd-ui-btn" href="' . esc_url($new) . '">Neuen Slider anlegen</a></p>';
+    echo '<section class="mgd-tools-slider mgd-kit-section mgd-ui-card"><p><a class="button mgd-ui-btn" href="' . esc_url($new) . '">Neuen Slider anlegen</a></p>';
     $rows = get_posts(['post_type' => 'mgd_slider', 'post_status' => ['publish', 'draft', 'pending', 'private'], 'numberposts' => 100]);
     if (!$rows) {
         echo '<p>Du hast noch keinen Slider. Lege einen an und binde ihn mit dem Shortcode oder dem Block „MGD Slider“ ein (in Divi gibt es das Modul „MGD Slider“).</p></section>';
