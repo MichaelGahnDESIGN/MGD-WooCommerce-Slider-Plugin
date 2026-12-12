@@ -9,6 +9,10 @@ Ein "Super-Slider" für WooCommerce von Michael Gahn DESIGN. Zwei Arten:
 
 In der kostenlosen Version kannst du bis zu 5 Slider anlegen. Mit einer Pro-Lizenz sind es unbegrenzt viele.
 
+## Neu ab Version 2.5.3
+
+- Unter Dashboard > Aktualisierungen gibt es den Kasten **MGD Tools**. Dort suchst du mit einem Klick nach neuen MGD-Versionen und trägst deine Seite im Lizenzsystem ein.
+
 ## Neu ab Version 2.5.2
 
 - Jede MGD-Seite hat oben denselben Kopf mit Umschalter **Automatisch · Hell · Dunkel** und dem Knopf **Jetzt prüfen**.
