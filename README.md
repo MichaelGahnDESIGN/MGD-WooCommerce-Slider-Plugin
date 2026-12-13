@@ -9,6 +9,11 @@ Ein "Super-Slider" für WooCommerce von Michael Gahn DESIGN. Zwei Arten:
 
 In der kostenlosen Version kannst du bis zu 5 Slider anlegen. Mit einer Pro-Lizenz sind es unbegrenzt viele.
 
+## Neu ab Version 2.5.5
+
+- Ist der Lizenzserver nicht erreichbar, bleibt Pro jetzt 7 Tage an. Danach läuft das Plugin mit den Free-Funktionen weiter.
+- Klarere Hinweise im Lizenzmenü.
+
 ## Neu ab Version 2.5.4
 
 - MGD Tools hat ein neues Design: Das Menü ist in Gruppen aufgeteilt, die Lizenz-Seite ist übersichtlicher.

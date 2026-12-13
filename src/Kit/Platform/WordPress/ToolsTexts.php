@@ -49,6 +49,8 @@ final class ToolsTexts
     public const LIC_NONE = \MGD\WooSlider\Kit\License\LicenseCardTexts::NONE;
     public const LIC_NOT_INCLUDED = \MGD\WooSlider\Kit\License\LicenseCardTexts::NOT_INCLUDED;
     public const LIC_GRACE = \MGD\WooSlider\Kit\License\LicenseCardTexts::GRACE;
+    // Wasserzeichen im Pro-Paket, nur die letzten 4 Zeichen
+    public const LIC_WATERMARK = \MGD\WooSlider\Kit\License\LicenseCardTexts::WATERMARK;
     public const LIC_NO_PRO = \MGD\WooSlider\Kit\License\LicenseCardTexts::NO_PRO;
     public const LIC_CHECKED = 'Lizenz geprüft am %s. Das Ergebnis wird bis zu 24 Stunden gespeichert.';
     // gleicher Text wie auf der Karte in Weitere Plugins
