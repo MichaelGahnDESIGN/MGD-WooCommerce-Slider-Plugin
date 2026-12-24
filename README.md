@@ -169,4 +169,4 @@ E-Mail: Anfrage@Michael-Gahn.de
 
 ## Lizenz
 
-GPL-2.0-or-later, siehe `LICENSE` (WordPress-Plugins sind abgeleitete Werke der GPL-Plattform). Marke, Update-Service und Pro-Inhalte: `MGD-HINWEISE.md`. Updates und Support nur mit Konto auf https://theme.michael-gahn.de und nur für unveränderte Installationen. _Entwurf, anwaltlich zu prüfen._
+GPL-2.0-or-later, siehe `LICENSE` (WordPress-Plugins sind abgeleitete Werke der GPL-Plattform). Marke, Update-Service und Pro-Inhalte: `MGD-HINWEISE.md`. Updates und Support nur mit Konto auf https://theme.michael-gahn.de und nur für unveränderte Installationen. _Keine Rechtsberatung._
