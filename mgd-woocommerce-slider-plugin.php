@@ -3,7 +3,7 @@
  * Plugin Name:       MGD Slider
  * Plugin URI:        https://theme.michael-gahn.de/plugins/mgd-woocommerce-slider-plugin
  * Description:       Slider für WordPress, WooCommerce und Divi, mit Slides von Hand oder automatisch aus Beiträgen, Seiten und Shop-Artikeln.
- * Version:           2.5.8
+ * Version:           2.5.9
  * Requires at least: 6.5
  * Requires PHP:      8.1
  * Author:            Michael Gahn DESIGN
@@ -17,7 +17,7 @@ defined('ABSPATH') || exit;
 
 use MGD\WooSlider\Kit\Platform\WordPress\{Setup, Tools};
 
-define('MGD_SLIDER_VERSION', '2.5.8');
+define('MGD_SLIDER_VERSION', '2.5.9');
 define('MGD_SLIDER_FILE', __FILE__);
 define('MGD_SLIDER_DIR', plugin_dir_path(__FILE__));
 define('MGD_SLIDER_URL', plugin_dir_url(__FILE__));
@@ -35,7 +35,7 @@ require_once MGD_SLIDER_DIR . 'inc/divi.php';
 require_once MGD_SLIDER_DIR . 'inc/render.php';
 require_once MGD_SLIDER_DIR . 'inc/admin.php';
 
-// Baukasten (Updates, Weitere Plugins, Installation melden) > inc/Kit, kommt vom Generator
+// Baukasten (Updates, Weitere Plugins, Automatische Updates) > inc/Kit, kommt vom Generator
 define('MGD_SLIDER_PRODUCT', 'mgd-slider-woocommerce');
 spl_autoload_register(static function (string $class): void {
     $prefix = 'MGD\\WooSlider\\Kit\\';

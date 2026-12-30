@@ -55,7 +55,7 @@ Im Menü **MGD Slider** gibt es die Seite **MGD Slider** (Info und Updates). Dor
 
 - die Version und ob es ein Update gibt (das Update kommt wie bei jedem WordPress-Plugin, es wird nichts ohne dein Zutun installiert),
 - **Weitere Plugins**: andere MGD-Plugins zum Ansehen, kostenlose kannst du mit einem Klick installieren (sie werden nie von selbst aktiviert),
-- der Schalter **Installation bei Michael Gahn DESIGN melden** (ab Werk an). Das Plugin meldet sich höchstens einmal am Tag bei theme.michael-gahn.de (Plugin, Version, Shopsystem, Domain, zufällige ID). Abgeschaltet läuft der Slider genauso weiter.
+- der Schalter **Automatische Updates** (ab Werk aus). Automatische Updates sind ab Werk aus. Schaltest du sie ein, meldet sich das Plugin höchstens einmal am Tag bei theme.michael-gahn.de (Plugin, Version, Shopsystem, Domain, zufällige ID). Abgeschaltet läuft der Slider genauso weiter.
 
 ## Installation, Schritt für Schritt
 
